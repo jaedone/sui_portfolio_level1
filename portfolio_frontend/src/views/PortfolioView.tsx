@@ -4,19 +4,19 @@ import { useState, useEffect } from "react"
 // PORTFOLIO DATA CONFIGURATION
 // ============================================================================
 const defaultPortfolioData = {
-  name: "LADY DIANE BAUZON CASILANG",
-  course: "BS in Information Technology",
-  school: "FEU Institute of Technology",
-  about: "I am a fourth-year IT student and freelance designer who integrates technical troubleshooting with creative insight to deliver innovative, efficient solutions.",
+  name: "MARK JOSEPH B. NEYPES",
+  course: "BS in Computer Science",
+  school: "Polytechnic University of the Philippines",
+  about: "I am a junior CS student who majors in Computational Research. I also enjoy organizing events both tech and non-tech.",
   skills: [
-    "Graphic Design",
-    "UI / UX Design",
+    "Web Development",
+    "Research",
     "Project Management",
-    "Full Stack Development",
-    "Web & App Development"
+    "Event Organization",
+    "Graphics Design",
   ],
-  linkedin: "https://www.linkedin.com/in/ldcasilang/",
-  github: "https://github.com/ldcasilang",
+  linkedin: "https://www.linkedin.com/in/jaedaaann/",
+  github: "https://github.com/jaedone",
   profile_photo_object_id: "",  // NEW FIELD
 }
 
